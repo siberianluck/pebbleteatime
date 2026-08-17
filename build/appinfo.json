@@ -1,0 +1,28 @@
+{
+    "displayName": "Tea Time",
+    "uuid": "e65abc3a-fe2c-4579-a6c7-f761cddcd6aa",
+    "sdkVersion": "3",
+    "targetPlatforms": [
+        "aplite",
+        "basalt",
+        "chalk",
+        "diorite",
+        "emery",
+        "flint",
+        "gabbro"
+    ],
+    "watchapp": {
+        "watchface": false
+    },
+    "resources": {
+        "media": []
+    },
+    "name": "teatime",
+    "shortName": "Tea Time",
+    "longName": "Tea Time",
+    "versionLabel": "1.0.0",
+    "companyName": "MakeAwesomeHappen",
+    "messageKeys": {},
+    "appKeys": {},
+    "capabilities": []
+}
